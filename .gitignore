@@ -1,0 +1,4 @@
+*.qdb
+build/
+test.*
+*.exe
